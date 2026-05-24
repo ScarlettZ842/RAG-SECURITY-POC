@@ -199,8 +199,8 @@ This project demonstrates vulnerabilities across all three pillars of security:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/rag-security-project.git
-cd rag-security-project
+git clone https://github.com/ScarlettZ842/RAG-SECURITY-POC 
+cd rag-security
 
 # Create virtual environment
 python3.11 -m venv venv
